@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+obsws-python
+pygame-ce
+numpy
+sounddevice
+av
